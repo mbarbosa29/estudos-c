@@ -1,0 +1,15 @@
+# Binarios e arquivos de compilacao
+output/
+*.exe
+*.out
+*.o
+*.obj
+
+# Arquivos gerados pelos exercicios
+diario_estudos.txt
+
+# Anotacoes locais
+manual de commit.txt
+
+# Configuracoes locais do VS Code
+.vscode/
